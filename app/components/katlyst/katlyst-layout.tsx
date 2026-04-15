@@ -8,6 +8,8 @@ import { ThemeToggle } from "../../components/theme-toggle";
 import { GridBackground } from "../../components/grid-background";
 import { KatlystLogo } from "../brand/katlyst-logo";
 import { useWallet } from "@/app/lib/wallet/context";
+import { Zap, Target, Shield } from "lucide-react";
+import { PathwayCard, PathwayCardProps } from "./pathway-card";
 
 /**
  * KatlystLayout Component
@@ -21,6 +23,7 @@ import { useWallet } from "@/app/lib/wallet/context";
  * Production Tip: This layout should wrap your main content pages.
  * The CoinPill automatically syncs with the backend via providers.tsx.
  */
+
 
 interface KatlystLayoutProps {
   children: ReactNode;
